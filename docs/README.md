@@ -1,8 +1,6 @@
 # NFL Big Data Bowl 2027 — Bộ Cẩm Nang Phân Tích, Kiểm Định & Triển Khai A–Z (Nhóm 3 Sinh Viên Y3–Y4 DS)
 
 > **Chủ đề:** *Beyond the Stopwatch: Combine 10 Hz Kinematics $\to$ NFL Regular-Season Performance*  
-> **Cuộc thi:** Kaggle NFL Big Data Bowl 2027 (Open & University Track — Hạn nộp: `06/01/2027`)  
-> **Chuẩn mực biên soạn:** Kiểm định phản biện độc lập + Chuẩn đồ án Khoa học Dữ liệu năm 3–4 (Y3–Y4 DS) + Chế độ liêm chính `benchmark` (zero-hallucination).
 
 ---
 
